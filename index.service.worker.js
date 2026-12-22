@@ -4,7 +4,7 @@
 // Incrementing CACHE_VERSION will kick off the install event and force
 // previously cached resources to be updated from the network.
 /** @type {string} */
-const CACHE_VERSION = '1797921140|8993767';
+const CACHE_VERSION = '1797928917|8935079';
 /** @type {string} */
 const CACHE_PREFIX = 'Porcelain Requie-sw-cache-';
 const CACHE_NAME = CACHE_PREFIX + CACHE_VERSION;
